@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MeetFlow — Videoconferência moderna, fácil e gratuita. Crie reuniões instantâneas sem precisar instalar nada."
+    />
+    <title>MeetFlow — Videoconferência Moderna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Animated background -->
+    <div class="bg-animation">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-brand">
+        <div class="logo">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="url(#logo-gradient)" />
+            <path
+              d="M10 13C10 11.8954 10.8954 11 12 11H17C18.1046 11 19 11.8954 19 13V23C19 24.1046 18.1046 25 17 25H12C10.8954 25 10 24.1046 10 23V13Z"
+              fill="white"
+            />
+            <path
+              d="M20 15L25.2 12.1C25.6 11.9 26 12.1 26 12.6V23.4C26 23.9 25.6 24.1 25.2 23.9L20 21V15Z"
+              fill="white"
+              opacity="0.8"
+            />
+            <defs>
+              <linearGradient id="logo-gradient" x1="0" y1="0" x2="36" y2="36">
+                <stop stop-color="#7C3AED" />
+                <stop offset="1" stop-color="#2563EB" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>MeetFlow</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Videoconferência do futuro
+        </div>
+        <h1>
+          Reuniões sem<br /><span class="gradient-text">complicação</span>
+        </h1>
+        <p class="hero-subtitle">
+          Crie reuniões instantâneas com vídeo HD, chat em tempo real e
+          compartilhamento de tela. Sem downloads. Sem cadastro. Só clicar e
+          começar.
+        </p>
+
+        <div class="action-cards">
+          <!-- Create Meeting -->
+          <div class="action-card" id="create-card">
+            <div class="card-icon">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M15.6 11.6L22 7v10l-6.4-4.6" />
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+              </svg>
+            </div>
+            <h3>Nova Reunião</h3>
+            <p>Crie uma sala instantaneamente e compartilhe o link</p>
+            <div class="name-input-group">
+              <input
+                type="text"
+                id="create-name"
+                placeholder="Seu nome"
+                class="input-name"
+                maxlength="30"
+              />
+            </div>
+            <button id="btn-create" class="btn btn-primary">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              Criar Reunião
+            </button>
+          </div>
+
+          <!-- Join Meeting -->
+          <div class="action-card" id="join-card">
+            <div class="card-icon card-icon-join">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                <polyline points="10 17 15 12 10 7" />
+                <line x1="15" y1="12" x2="3" y2="12" />
+              </svg>
+            </div>
+            <h3>Entrar em Reunião</h3>
+            <p>Insira o código da sala para participar</p>
+            <div class="name-input-group">
+              <input
+                type="text"
+                id="join-name"
+                placeholder="Seu nome"
+                class="input-name"
+                maxlength="30"
+              />
+            </div>
+            <div class="join-input-group">
+              <input
+                type="text"
+                id="room-code"
+                placeholder="Código da sala"
+                class="input-code"
+                maxlength="12"
+              />
+              <button id="btn-join" class="btn btn-secondary">
+                Entrar
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Section -->
+      <section class="features">
+        <div class="feature">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <h4>Seguro</h4>
+          <p>Conexão peer-to-peer criptografada</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h4>Instantâneo</h4>
+          <p>Sem download, direto no navegador</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h4>Compartilhar Tela</h4>
+          <p>Apresente com um clique</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h4>Chat Integrado</h4>
+          <p>Converse enquanto apresenta</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>
